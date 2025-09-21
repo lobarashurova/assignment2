@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transcript Manager</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen">
+<div id="app" class="container mx-auto p-4">
+    <h1 class="text-3xl font-bold mb-6 text-center">Transcript Manager</h1>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Add Student Card -->
+        <div class="bg-white rounded-lg shadow-md p-6">
+            <h2 class="text-xl font-semibold mb-4">Add Student</h2>
+            <input type="text" id="studentName" placeholder="Student Name" class="w-full p-2 border rounded mb-4">
+            <button id="addStudentBtn" class="w-full bg-blue-500 text-white p-2 rounded hover:bg-blue-600">Add Student</button>
+        </div>
+
+        <!-- Get Student IDs Card -->
+        <div class="bg-white rounded-lg shadow-md p-6">
+            <h2 class="text-xl font-semibold mb-4">Get Student IDs</h2>
+            <input type="text" id="searchName" placeholder="Student Name" class="w-full p-2 border rounded mb-4">
+            <button id="getStudentIDsBtn" class="w-full bg-green-500 text-white p-2 rounded hover:bg-green-600">Get Student IDs</button>
+        </div>
+
+        <!-- Add Grade Card -->
+        <div class="bg-white rounded-lg shadow-md p-6">
+            <h2 class="text-xl font-semibold mb-4">Add Grade</h2>
+            <input type="number" id="gradeStudentID" placeholder="Student ID" class="w-full p-2 border rounded mb-2">
+            <input type="text" id="gradeCourse" placeholder="Course" class="w-full p-2 border rounded mb-2">
+            <input type="number" id="gradeValue" placeholder="Grade" class="w-full p-2 border rounded mb-4">
+            <button id="addGradeBtn" class="w-full bg-yellow-500 text-white p-2 rounded hover:bg-yellow-600">Add Grade</button>
+        </div>
+
+        <!-- Get Transcript Card -->
+        <div class="bg-white rounded-lg shadow-md p-6">
+            <h2 class="text-xl font-semibold mb-4">Get Transcript</h2>
+            <input type="number" id="transcriptStudentID" placeholder="Student ID" class="w-full p-2 border rounded mb-4">
+            <button id="getTranscriptBtn" class="w-full bg-purple-500 text-white p-2 rounded hover:bg-purple-600">Get Transcript</button>
+        </div>
+
+        <!-- Get Grade Card -->
+        <div class="bg-white rounded-lg shadow-md p-6">
+            <h2 class="text-xl font-semibold mb-4">Get Grade</h2>
+            <input type="number" id="getGradeStudentID" placeholder="Student ID" class="w-full p-2 border rounded mb-2">
+            <input type="text" id="getGradeCourse" placeholder="Course" class="w-full p-2 border rounded mb-4">
+            <button id="getGradeBtn" class="w-full bg-teal-500 text-white p-2 rounded hover:bg-teal-600">Get Grade</button>
+        </div>
+
+        <!-- Get All Transcripts Card -->
+        <div class="bg-white rounded-lg shadow-md p-6">
+            <h2 class="text-xl font-semibold mb-4">Get All Transcripts</h2>
+            <button id="getAllTranscriptsBtn" class="w-full bg-indigo-500 text-white p-2 rounded hover:bg-indigo-600">Get All Transcripts</button>
+        </div>
+
+        <!-- Delete Student Card -->
+        <div class="bg-white rounded-lg shadow-md p-6">
+            <h2 class="text-xl font-semibold mb-4">Delete Student</h2>
+            <input type="number" id="deleteStudentID" placeholder="Student ID" class="w-full p-2 border rounded mb-4">
+            <button id="deleteStudentBtn" class="w-full bg-red-500 text-white p-2 rounded hover:bg-red-600">Delete Student</button>
+        </div>
+    </div>
+
+    <!-- Results Display -->
+    <div id="results" class="mt-8 bg-white rounded-lg shadow-md p-6">
+        <h2 class="text-xl font-semibold mb-4">Results</h2>
+        <pre id="resultContent" class="bg-gray-100 p-4 rounded text-sm overflow-x-auto"></pre>
+    </div>
+</div>
+
+<script type="module" src="./dist/index.js"></script>
+</body>
+</html>
